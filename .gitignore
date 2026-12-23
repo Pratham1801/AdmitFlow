@@ -1,0 +1,43 @@
+
+# Java
+*.class
+*.jar
+*.war
+*.log
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+application-local.properties
+application-secret.properties
+
+# React / Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+*.pid
+
+# Temporary files
+*.tmp
+*.swp
