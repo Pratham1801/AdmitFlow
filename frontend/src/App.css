@@ -1,0 +1,265 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.admitflow-container {
+  min-height: 100vh;
+  background: #f4f6fb;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.app-header {
+  background: #173b70;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+.app-header h1 {
+  font-size: 36px;
+  margin: 0 0 8px;
+}
+
+.app-header p {
+  margin: 5px;
+  color: #dbeafe;
+}
+
+.app-header h2 {
+  font-size: 19px;
+  margin: 12px 0 0;
+}
+
+.form-container {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.form-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-heading h2 {
+  color: #173b70;
+  font-size: 27px;
+}
+
+.form-heading p {
+  color: #64748b;
+}
+
+.progress-section {
+  margin-bottom: 30px;
+  color: #475569;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 33.33%;
+  background: #2563eb;
+}
+
+.form-container h3 {
+  color: #173b70;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  color: #1e293b;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.address-heading {
+  margin-top: 35px;
+}
+
+.submit-button {
+  display: block;
+  margin: 30px auto 0;
+  padding: 13px 28px;
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #173b70;
+}
+
+.success-message {
+  text-align: center;
+  color: #15803d;
+  margin-top: 18px;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+
+@media (max-width: 650px) {
+  .form-container {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header h1 {
+    font-size: 29px;
+  }
+}
+
+.document-status-section {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.document-status-section h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.document-status-item {
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: white;
+}
+
+.document-status-item p {
+  margin: 6px 0;
+}
+
+/* Staff Document Verification */
+
+.staff-verification {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.staff-verification h2 {
+  color: #243b64;
+  margin-bottom: 25px;
+}
+
+.staff-verification .document-status-item {
+  margin-bottom: 18px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.staff-verification .document-status-item h3 {
+  color: #333;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.staff-verification input {
+  padding: 10px;
+  margin: 10px 8px 0 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  min-width: 250px;
+}
+
+.staff-verification button {
+  padding: 9px 18px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.staff-verification button:first-of-type {
+  background: #198754;
+  color: white;
+}
+
+.staff-verification button:hover {
+  opacity: 0.85;
+}
+
+.staff-verification .success-message {
+  color: #198754;
+  font-weight: 600;
+}
+
+.staff-verification .error-message {
+  color: #dc3545;
+  font-weight: 600;
+}
