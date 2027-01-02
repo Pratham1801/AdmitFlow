@@ -41,3 +41,16 @@ desktop.ini
 # Temporary files
 *.tmp
 *.swp
+
+# Uploaded admission documents
+backend/admit_flow/uploads/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build output
+backend/admit_flow/target/
+frontend/node_modules/
+frontend/dist/
