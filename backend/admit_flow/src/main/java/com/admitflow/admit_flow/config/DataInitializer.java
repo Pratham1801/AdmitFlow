@@ -12,7 +12,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 
 @Configuration
 public class DataInitializer {
-    
+
 
     @Bean
     CommandLineRunner createStaffAccounts(
@@ -29,6 +29,8 @@ public class DataInitializer {
         };
     }
 
+
+    
     private void createStaff(
             UserRepository userRepository,
             InstitutionRepository institutionRepository,
